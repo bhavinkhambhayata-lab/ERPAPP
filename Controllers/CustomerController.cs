@@ -277,6 +277,9 @@ namespace ERPAPP.Controllers
             //if (model.GSTCustomerType == null)
             //    ModelState.AddModelError("GSTCustomerType", "GST Cust. Type Should Not Be Blank");
 
+            if (!model.GSTCustomerType.HasValue)
+                ModelState.AddModelError("GSTCustomerType", "GST Cust Type is required.");
+
             // =========================
             // GST TYPE BASED VALIDATION
             // =========================
@@ -943,6 +946,9 @@ namespace ERPAPP.Controllers
 
             //if (model.GSTCustomerType == null)
             //    ModelState.AddModelError("GSTCustomerType", "GST Cust. Type Should Not Be Blank");
+
+            if (!model.GSTCustomerType.HasValue)
+                ModelState.AddModelError("GSTCustomerType", "GST Cust Type is required.");
 
             // =========================
             // GST TYPE BASED VALIDATION

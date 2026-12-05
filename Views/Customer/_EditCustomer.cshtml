@@ -1140,7 +1140,7 @@
                     </div>
 
                     <div class="row mt-2">
-                        <label class="col-12 col-sm-4 col-form-label">GST Cust Type</label>
+                        <label class="col-12 col-sm-4 col-form-label">GST Cust Type<span class="required-star">*</span></label>
                         <div class="col-12 col-sm-8">
                             <select asp-for="GSTCustomerType"
                                     asp-items="@(new SelectList(Model.CustomerDropDownModel.GSTCustomerTypes, "Code", "Name"))"
